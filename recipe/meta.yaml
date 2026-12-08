@@ -1,5 +1,6 @@
 {% set name = "emc2" %}
 {% set version = "1.4.0" %}
+{% set python_min = "3.13" %}
 
 
 package:
@@ -18,6 +19,7 @@ build:
 requirements:
   host:
     - pip
+    - setuptools
     - python {{ python_min }}
   run:
     - python >={{ python_min }}
